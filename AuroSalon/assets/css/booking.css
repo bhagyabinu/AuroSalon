@@ -1,0 +1,122 @@
+
+
+body {
+  font-family: "Karla", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: url('../images/booking-bg.jpg') no-repeat center center/cover;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+h2 {
+   font-family: "Playwrite DE Grund", cursive;
+  text-align: center;
+  color: #fff;
+  margin-top: 40px;
+  font-size: 36px;
+}
+
+#booking-form {
+  background-color: rgba(0, 0,0, 0.5);
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+#booking-form input[type="text"],
+#booking-form input[type="email"],
+#booking-form input[type="date"],
+#booking-form input[type="number"],
+#booking-form select,
+#booking-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+#booking-form label {
+  font-weight: 600;
+  margin-top: 12px;
+  display: block;
+}
+
+#booking-form input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+#booking-form button {
+  background-color: #d09e80;
+  color: #fff;
+  border: none;
+  padding: 14px 25px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  margin-top: 20px;
+}
+
+#booking-form button:hover {
+  background-color: #b78165;
+}
+
+.success-msg, .error-msg {
+  text-align: center;
+  font-size: 18px;
+  margin-top: 20px;
+}
+
+.booking-note {
+  position: relative;
+  background-color: #feffd8;
+  border-left: 6px solid #ced134;
+  padding: 15px 40px 15px 20px; /* extra right padding for button */
+  margin-top: 50px;
+  margin-bottom: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 600px;
+  font-size: 16px;
+  color: #444;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+
+.success-message {
+  background-color: #ffd1d1;
+  color: #15c7af;
+  border-left: 6px solid #15c7af;
+}
+
+/* Error Message */
+.error-message {
+  background-color: #ffd6d6;
+  color: #c71585;
+  border-left: 6px solid #c71585;
+  
+
+}
+
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  color: #888;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+

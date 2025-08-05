@@ -1,0 +1,97 @@
+.site-footer {
+    background: linear-gradient(to right, #73679c, #8a82ad);
+    color: #ffffff;
+    padding: 3rem 2rem 1rem;
+    font-size: 0.95rem;
+     font-family: "Karla", sans-serif;
+  }
+  
+  .footer-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: auto;
+    padding-bottom: 2rem;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-brand,
+  .footer-links,
+  .footer-contact {
+    flex: 1 1 250px;
+    margin-bottom: 2rem;
+  }
+  
+  .footer-brand img {
+    height: 150px; /* Or more, depending on how big you want it */
+  margin-bottom: 1rem;
+  }
+  
+  .footer-links h4,
+  .footer-contact h4 {
+    margin-bottom: 1rem;
+    font-size: 1.2rem;
+  }
+  
+  .footer-links ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-links li {
+    margin-bottom: 0.5rem;
+  }
+  
+  .footer-links a {
+    color: #f5e1f2;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  
+  .footer-links a:hover {
+    color: #ffffff;
+  }
+  
+  .footer-contact p {
+    margin-bottom: 0.5rem;
+  }
+
+  .social-icons{
+    margin-top: 2rem;
+  }
+  
+.social-icons a {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 30px;
+  color: white;
+  transition: transform 0.3s, color 0.3s;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: #ffd700; /* Gold or any accent color */
+}
+  
+ 
+
+  .social-icons img {
+    height: 30px;
+    width: 30px;
+    object-fit: cover;
+    transition: transform 0.3s;
+  }
+  
+  .social-icons img:hover {
+    transform: scale(1.2);
+  }
+  
+  .footer-bottom {
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    padding-top: 1rem;
+    font-size: 0.85rem;
+    margin-top: 1rem;
+  }
+
